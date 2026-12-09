@@ -61,7 +61,6 @@
                     <li><a href="<?php echo e(baseUrl('index.php')); ?>" class="hover:text-white transition-colors">Home</a></li>
                     <li><a href="<?php echo e(baseUrl('shop.php')); ?>" class="hover:text-white transition-colors">Shop All</a></li>
                     <li><a href="<?php echo e(baseUrl('index.php#categories-overview')); ?>" class="hover:text-white transition-colors">Browse Categories</a></li>
-                    <li><a href="<?php echo e(baseUrl('index.php#foundation-status')); ?>" class="hover:text-white transition-colors">Store Status</a></li>
                 </ul>
             </div>
 
