@@ -1,0 +1,43 @@
+# Database credentials & local environment configuration
+config/database.php
+config/*.local.php
+.env
+.env.*
+!.env.example
+
+# Temporary uploads & test artifacts
+uploads/products/*
+!uploads/products/.gitkeep
+assets/images/products/prod-*
+scratch/
+tests/tmp/
+test_*.php
+qa_*.php
+*.tmp
+*.bak
+*.swp
+
+# Logs & debug output
+*.log
+logs/
+error_log
+debug.log
+
+# IDE-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.phpactor.json
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Local dependencies & caches
+vendor/
+node_modules/
+.phpunit.cache/
+composer.phar

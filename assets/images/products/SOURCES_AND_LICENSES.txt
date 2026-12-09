@@ -1,0 +1,100 @@
+BagHub Product Image Sources & License Reference
+================================================
+
+License Summary:
+All 17 sourced stock photographs below were downloaded locally from Unsplash
+(images.unsplash.com) and are used under the Unsplash License:
+- URL: https://unsplash.com/license
+- Terms: Free to download and use for commercial and non-commercial purposes.
+  No permission needed (attribution appreciated).
+- No external hotlinking is used; all files are stored locally in assets/images/products/.
+
+1. Backpacks
+- File: kodiak-waxed-backpack.jpg
+  Product: Kodiak Waxed Canvas & Leather Backpack
+  Source URL: https://images.unsplash.com/photo-1503956011720-b85f3dcf88ce?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+2. Handbags
+- File: clara-pebbled-satchel.jpg
+  Product: Clara Pebbled Grey Leather Satchel
+  Source URL: https://images.unsplash.com/photo-1605733513597-a8f8341084e6?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: noir-chevron-chain-bag.jpg
+  Product: Noir Chevron Quilted Chain Bag
+  Source URL: https://images.unsplash.com/photo-1548036328-c9fa89d128fa?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: amalfi-woven-handbag.jpg
+  Product: Amalfi Woven Leather Flap Handbag
+  Source URL: https://images.unsplash.com/photo-1590874103328-eac38a683ce7?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: blush-chevron-shoulder.jpg
+  Product: Blush Chevron Chain Shoulder Bag
+  Source URL: https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+3. Laptop Bags
+- File: oxford-cognac-briefcase.jpg
+  Product: Oxford Cognac Leather 15" Briefcase
+  Source URL: https://images.unsplash.com/photo-1643168661851-199cf2bba5c0?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: tan-leather-laptop-sleeve.jpg
+  Product: Minimalist Tan Leather 14" Laptop Sleeve
+  Source URL: https://images.unsplash.com/photo-1689757875266-66446af145dc?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: stealth-black-messenger.jpg
+  Product: Stealth Black Leather Messenger 15"
+  Source URL: https://images.unsplash.com/photo-1795239055618-bbe4e1cda70c?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: artisan-saddle-satchel.jpg
+  Product: Artisan Saddle Satchel 15.6" Laptop Bag
+  Source URL: https://images.unsplash.com/photo-1517612228538-cefdbc2c01e7?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+4. Travel Bags
+- File: atlas-obsidian-spinner.jpg
+  Product: Atlas Obsidian Hard-Shell Spinner Carry-On
+  Source URL: https://images.unsplash.com/photo-1673505705673-9e2c09d388b8?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: mariner-navy-duffel.jpg
+  Product: Mariner Navy 50L Wheeled Travel Duffel
+  Source URL: https://images.unsplash.com/photo-1761653457980-21b9f7fd3a04?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: jetsetter-duffel-set.jpg
+  Product: Jetsetter 2-Piece Navy Travel Duffel Set
+  Source URL: https://images.unsplash.com/photo-1562870152-e9b679706659?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: outlander-khaki-holdall.jpg
+  Product: Outlander Khaki Canvas Weekender Holdall
+  Source URL: https://images.unsplash.com/photo-1511301813671-6283d5fba583?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+5. Wallets
+- File: artisan-mahogany-bifold.jpg
+  Product: Artisan Mahogany Stitched Bifold Wallet
+  Source URL: https://images.unsplash.com/photo-1531190260877-c8d11eb5afaf?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: executive-pebbled-card-sleeve.jpg
+  Product: Executive Pebbled Black Card Sleeve
+  Source URL: https://images.unsplash.com/photo-1596253399632-0bc9d778db0b?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: urban-slate-slim-wallet.jpg
+  Product: Urban Slate Pull-Tab Slim Wallet
+  Source URL: https://images.unsplash.com/photo-1614267119077-51bdcbf9f77a?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
+
+- File: monogram-zip-card-wallet.jpg
+  Product: Monogram Pebbled Zip Coin & Card Wallet
+  Source URL: https://images.unsplash.com/photo-1641932969401-a541b8f29155?fm=jpg&fit=crop&w=900&q=80
+  License: Unsplash License (https://unsplash.com/license)
