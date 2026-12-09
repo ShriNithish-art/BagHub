@@ -86,6 +86,7 @@ baghub/
 ├── database/
 │   ├── baghub.sql
 │   ├── cart_migration.sql
+│   ├── catalogue_expansion_seed.sql
 │   ├── checkout_migration.sql
 │   └── order_management_migration.sql
 ├── includes/
@@ -123,10 +124,11 @@ baghub/
    Open the **XAMPP Control Panel** and start **Apache** and **MySQL**.
 3. **Create Database & Import SQL Files (in order):**
    Open **phpMyAdmin** (`http://localhost/phpmyadmin`), create database `baghub_db` (or let `baghub.sql` create it), select `baghub_db`, and import the SQL files in the following sequence:
-   1. `database/baghub.sql`
-   2. `database/cart_migration.sql`
-   3. `database/checkout_migration.sql`
-   4. `database/order_management_migration.sql`
+   1. `database/baghub.sql` (base schema, 5 categories, and first 10 products)
+   2. `database/cart_migration.sql` (persistent carts and cart items tables)
+   3. `database/checkout_migration.sql` (order and order item snapshots schema updates)
+   4. `database/order_management_migration.sql` (cancellation, stock restoration, and COD collection columns)
+   5. `database/catalogue_expansion_seed.sql` (idempotent seed adding the remaining 20 products for a full 30-product catalogue matching `assets/images/products/`)
 4. **Configure Database Connection:**
    Copy `config/database.example.php` to `config/database.php` and set your MySQL connection constants:
    ```php

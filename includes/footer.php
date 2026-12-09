@@ -70,7 +70,7 @@
                 <ul class="space-y-2.5 text-sm text-stone-400">
                     <li>support@baghub.local</li>
                     <li>Mon – Sat, 9:00 AM – 6:00 PM</li>
-                    <li class="text-xs text-stone-500 pt-1">Plain PHP + MySQL PDO Foundation</li>
+                    <li class="text-xs text-stone-500 pt-1">Cash on Delivery Available Across India</li>
                 </ul>
             </div>
         </div>
